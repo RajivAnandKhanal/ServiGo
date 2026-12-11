@@ -24,3 +24,4 @@ media
 
 # Environment variables
 .env
+venv/
